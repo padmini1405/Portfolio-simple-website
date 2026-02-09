@@ -49,7 +49,7 @@ body{
     margin: 5px;
 }
 .section-six__title a{ 
-    color :rgb(98, 98, 205)
+    color :rgb(223, 161, 69);
 }
 .section-four li,.section-three li{
     list-style: none;
@@ -105,4 +105,5 @@ body{
     padding-right: 20px;
     background-color: burlywood;
     border: none;
+
 }
