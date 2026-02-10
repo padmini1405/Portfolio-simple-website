@@ -10,6 +10,9 @@ This project contains two pages:
 - HTML5
 - CSS3
 
+## How to view
+you can access my portfolio website by visiting this https://padmini1405.github.io/Portfolio-simple-website/ feel free to explore the content and get in touch.
+
 ## Purpose
 Created to practice frontend fundamentals and build a simple online portfolio.
 
